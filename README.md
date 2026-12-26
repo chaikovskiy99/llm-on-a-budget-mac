@@ -30,22 +30,8 @@ Instead of making people repeat the same experiments, this project shares config
 - **Benchmarks:** Generation speed, prompt processing, memory consumption, context length, and stability.
 - **Practical findings:** What works, what doesn't, and which compromises are worth making.
 
-## Supported inference engines
 
-Configurations and experiments may include:
-
-| Inference engine | Focus |
-|---|---|
-| llama.cpp | GGUF models, CPU/GPU offloading, MoE tuning |
-| MLX | Apple Silicon native inference |
-| Ollama | Convenient local model management |
-| Magnitude | Memory-efficient local inference |
-| Phollama | Disk-offloaded model inference |
-| oMLX | Apple Silicon model serving |
-
-Engine support depends on the individual model and available configurations.
-
-## Installation
+## Engine Installation
 
 ## Why Splash-M1?
 
